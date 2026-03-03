@@ -1,0 +1,110 @@
+[
+  {
+    "description": "Routine office visit - Type 2 diabetes follow-up",
+    "member_id": "MBR-001",
+    "provider_npi": "1234567890",
+    "claim_type": "professional",
+    "service_date": "2026-02-15",
+    "place_of_service": "11",
+    "primary_icd10": "E11.9",
+    "lines": [
+      {"cpt_code": "99214", "charge_amount": 250.00},
+      {"cpt_code": "80053", "charge_amount": 75.00},
+      {"cpt_code": "85025", "charge_amount": 50.00}
+    ]
+  },
+  {
+    "description": "Annual preventive exam",
+    "member_id": "MBR-002",
+    "provider_npi": "1234567890",
+    "claim_type": "professional",
+    "service_date": "2026-03-01",
+    "place_of_service": "11",
+    "primary_icd10": "Z00.00",
+    "lines": [
+      {"cpt_code": "99386", "charge_amount": 400.00},
+      {"cpt_code": "90471", "charge_amount": 30.00},
+      {"cpt_code": "90688", "charge_amount": 55.00}
+    ]
+  },
+  {
+    "description": "Emergency room visit - abdominal pain",
+    "member_id": "MBR-001",
+    "provider_npi": "4567890123",
+    "claim_type": "professional",
+    "service_date": "2026-03-10",
+    "place_of_service": "23",
+    "primary_icd10": "R10.9",
+    "secondary_icd10": "K21.0",
+    "lines": [
+      {"cpt_code": "99283", "charge_amount": 850.00},
+      {"cpt_code": "80053", "charge_amount": 80.00},
+      {"cpt_code": "71046", "charge_amount": 175.00}
+    ]
+  },
+  {
+    "description": "Telehealth visit - migraine",
+    "member_id": "MBR-004",
+    "provider_npi": "1234567890",
+    "claim_type": "professional",
+    "service_date": "2026-03-15",
+    "place_of_service": "02",
+    "primary_icd10": "G43.909",
+    "lines": [
+      {"cpt_code": "99442", "charge_amount": 120.00}
+    ]
+  },
+  {
+    "description": "Specialist visit - hypertension with labs",
+    "member_id": "MBR-003",
+    "provider_npi": "2345678901",
+    "claim_type": "professional",
+    "service_date": "2026-04-01",
+    "place_of_service": "11",
+    "primary_icd10": "I10",
+    "secondary_icd10": "E78.5",
+    "lines": [
+      {"cpt_code": "99215", "charge_amount": 375.00},
+      {"cpt_code": "80053", "charge_amount": 65.00},
+      {"cpt_code": "85025", "charge_amount": 45.00},
+      {"cpt_code": "36415", "charge_amount": 20.00}
+    ]
+  },
+  {
+    "description": "Out-of-network dermatology visit",
+    "member_id": "MBR-001",
+    "provider_npi": "6789012345",
+    "claim_type": "professional",
+    "service_date": "2026-04-10",
+    "place_of_service": "11",
+    "primary_icd10": "L70.0",
+    "lines": [
+      {"cpt_code": "99213", "charge_amount": 185.00}
+    ]
+  },
+  {
+    "description": "High-cost surgical claim (requires prior auth)",
+    "member_id": "MBR-001",
+    "provider_npi": "5678901234",
+    "claim_type": "professional",
+    "service_date": "2026-05-01",
+    "place_of_service": "24",
+    "primary_icd10": "M54.5",
+    "prior_auth_number": "PA-2026-001",
+    "lines": [
+      {"cpt_code": "29881", "charge_amount": 12000.00}
+    ]
+  },
+  {
+    "description": "Suspicious claim - potential upcoding",
+    "member_id": "MBR-004",
+    "provider_npi": "1234567890",
+    "claim_type": "professional",
+    "service_date": "2026-05-15",
+    "place_of_service": "11",
+    "primary_icd10": "J06.9",
+    "lines": [
+      {"cpt_code": "99215", "charge_amount": 500.00}
+    ]
+  }
+]
